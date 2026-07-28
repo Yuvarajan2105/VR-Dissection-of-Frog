@@ -69,6 +69,6 @@ For academic/internship use only.
 
 ## Author
 
-Yuvarajan
-Barath R
-Sudhish B
+- Yuvarajan
+- Barath R
+- Sudhish B
