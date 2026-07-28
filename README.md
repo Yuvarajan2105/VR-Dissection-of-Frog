@@ -63,14 +63,6 @@ Assets/
 - Built and tested in the Unity Editor using the XR Device Simulator.
 - Uses Git LFS for large binary assets (models, textures).
 
-## Screenshots
-
-<!-- Add screenshots below by replacing the paths with your actual image files -->
-
-| Frog on the dissection table | Scalpel grab & incision | Muscle layer revealed |
-|---|---|---|
-| ![Frog setup](Screenshots/frog_setup.png) | ![Incision](Screenshots/incision.png) | ![Muscle layer](Screenshots/muscle_layer.png) |
-
 ## License
 
 For academic/internship use only.
@@ -78,3 +70,8 @@ For academic/internship use only.
 ## Author
 
 Yuvarajan
+
+## Contributors
+
+- Barath R
+- Sudhish B
