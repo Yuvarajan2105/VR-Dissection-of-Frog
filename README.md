@@ -70,8 +70,5 @@ For academic/internship use only.
 ## Author
 
 Yuvarajan
-
-## Contributors
-
-- Barath R
-- Sudhish B
+Barath R
+Sudhish B
